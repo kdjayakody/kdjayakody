@@ -79,6 +79,8 @@ const KDJayakody = {
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/kdjayakody/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kdj@kdj.lk)
 
+✍️ Writing in Sinhala: [AI guides and news](https://kd.lk/news) · [MCP servers for AI coding](https://kd.lk/news/mcp-servers-for-ai-coding) · [KD Store books](https://kd.lk/store)
+
 </div>
 
 ---
